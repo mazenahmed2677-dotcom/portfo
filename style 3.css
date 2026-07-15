@@ -1,0 +1,92 @@
+body{
+    background: #a2a2a3;
+    padding-top: 50px;
+}
+
+.card{
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+
+.card img{
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-body{
+    text-align: center;
+}
+
+.card-title{
+    font-size: 24px;
+    font-weight: bold;
+    color: #dc3545;
+}
+
+.card-text{
+    font-size: 15px;
+    color: #555;
+}
+
+.btn-danger{
+    width: 100%;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn-danger:hover{
+    background-color: #b02a37;
+    transform: scale(1.05);
+}
+
+h1{
+    font-weight: bold;
+}
+
+<!--bootstrap--->
+.navbar{
+    background-color: #fff !important;
+    box-shadow: 0 3px 10px rgba(0,0,0,.15);
+}
+
+.navbar-brand{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-link{
+    font-size: 18px;
+    transition: .3s;
+}
+
+.nav-link:hover{
+    color: #dc3545 !important;
+    padding-left: 10px;
+}
+
+
+.Price {
+    width: 50%;
+    border-radius: 20px;
+    background-color: #d8d8db;
+}
+
+<!--footer--->
+
+footer {
+    border-top: 3px solid #dc3545;
+}
+
+footer a:hover {
+    color: #dc3545 !important;
+}
